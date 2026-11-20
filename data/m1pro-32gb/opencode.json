@@ -2901,17 +2901,17 @@
     },
     {
       "cacheCreationTokens": 8016,
-      "cacheReadTokens": 1212213,
+      "cacheReadTokens": 2007275,
       "date": "2026-11-20",
-      "inputTokens": 182547,
+      "inputTokens": 319056,
       "modelBreakdowns": [
         {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 1212213,
-          "cost": 0.27864772500000007,
-          "inputTokens": 182544,
+          "cacheReadTokens": 2007275,
+          "cost": 0.5803128750000001,
+          "inputTokens": 319053,
           "modelName": "gemini-3.6-flash",
-          "outputTokens": 5293
+          "outputTokens": 30833
         },
         {
           "cacheCreationTokens": 8016,
@@ -2926,18 +2926,18 @@
         "gemini-3.6-flash",
         "fusion"
       ],
-      "outputTokens": 5306,
-      "totalCost": 0.2795556450000001,
-      "totalTokens": 1416342,
-      "costCapturedAt": "2026-11-20 04:00"
+      "outputTokens": 30846,
+      "totalCost": 0.5812207950000001,
+      "totalTokens": 2385154,
+      "costCapturedAt": "2026-11-21 04:11"
     }
   ],
   "totals": {
-    "inputTokens": 276685956,
-    "outputTokens": 24348903,
+    "inputTokens": 276822465,
+    "outputTokens": 24374443,
     "cacheCreationTokens": 15963816,
-    "cacheReadTokens": 5109217025,
-    "totalTokens": 5427130744,
-    "totalCost": 3595.4472667288987
+    "cacheReadTokens": 5110012087,
+    "totalTokens": 5428099556,
+    "totalCost": 3595.7489318788985
   }
 }
