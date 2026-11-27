@@ -3022,14 +3022,37 @@
       "totalCost": 0.013682493,
       "totalTokens": 506647,
       "costCapturedAt": "2026-11-27 04:00"
+    },
+    {
+      "cacheCreationTokens": 39324,
+      "cacheReadTokens": 452808,
+      "date": "2026-11-27",
+      "inputTokens": 27758,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 39324,
+          "cacheReadTokens": 452808,
+          "cost": 0.012854682000000003,
+          "inputTokens": 27758,
+          "modelName": "fusion",
+          "outputTokens": 2633
+        }
+      ],
+      "modelsUsed": [
+        "fusion"
+      ],
+      "outputTokens": 2633,
+      "totalCost": 0.012854682000000003,
+      "totalTokens": 526866,
+      "costCapturedAt": "2026-11-28 04:04"
     }
   ],
   "totals": {
-    "inputTokens": 276993812,
-    "outputTokens": 24481785,
-    "cacheCreationTokens": 17536028,
-    "cacheReadTokens": 5125884812,
-    "totalTokens": 5445864984,
-    "totalCost": 3596.653064953399
+    "inputTokens": 277021570,
+    "outputTokens": 24484418,
+    "cacheCreationTokens": 17575352,
+    "cacheReadTokens": 5126337620,
+    "totalTokens": 5446391850,
+    "totalCost": 3596.665919635399
   }
 }
