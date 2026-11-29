@@ -4793,14 +4793,87 @@
       "totalCost": 0.3618736575000001,
       "totalTokens": 10790900,
       "costCapturedAt": "2026-11-29 03:00"
+    },
+    {
+      "cacheCreationTokens": 1196014,
+      "cacheReadTokens": 19928142,
+      "date": "2026-11-29",
+      "inputTokens": 218178,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 1196014,
+          "cacheReadTokens": 12165454,
+          "cost": 1.4819803109999994,
+          "inputTokens": 312,
+          "modelName": "fusion",
+          "outputTokens": 36240
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 7762688,
+          "cost": 0.08752970279999998,
+          "inputTokens": 217866,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 22727
+        }
+      ],
+      "modelsUsed": [
+        "fusion",
+        "deepseek-v4.1-flash-free"
+      ],
+      "outputTokens": 58967,
+      "totalCost": 1.5695100137999995,
+      "totalTokens": 21471603,
+      "costCapturedAt": "2026-11-30 03:00"
+    },
+    {
+      "cacheCreationTokens": 824377,
+      "cacheReadTokens": 25023394,
+      "date": "2026-11-30",
+      "inputTokens": 1398148,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 8154847,
+          "cost": 2.957444699999998,
+          "inputTokens": 884885,
+          "modelName": "gemini-4-argon",
+          "outputTokens": 30919
+        },
+        {
+          "cacheCreationTokens": 824377,
+          "cacheReadTokens": 10771779,
+          "cost": 1.5230092859999995,
+          "inputTokens": 310138,
+          "modelName": "fusion",
+          "outputTokens": 28173
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 6096768,
+          "cost": 0.0662439558,
+          "inputTokens": 203125,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 8566
+        }
+      ],
+      "modelsUsed": [
+        "fusion",
+        "gemini-4-argon",
+        "deepseek-v4.1-flash-free"
+      ],
+      "outputTokens": 67658,
+      "totalCost": 4.546697941800001,
+      "totalTokens": 27378490,
+      "costCapturedAt": "2026-11-30 03:00"
     }
   ],
   "totals": {
-    "inputTokens": 514160049,
-    "outputTokens": 24169486,
-    "cacheCreationTokens": 21928231,
-    "cacheReadTokens": 7291018870,
-    "totalTokens": 7856410794,
-    "totalCost": 4610.721596853101
+    "inputTokens": 515776375,
+    "outputTokens": 24296111,
+    "cacheCreationTokens": 23948622,
+    "cacheReadTokens": 7335970406,
+    "totalTokens": 7905260887,
+    "totalCost": 4616.837804808701
   }
 }
