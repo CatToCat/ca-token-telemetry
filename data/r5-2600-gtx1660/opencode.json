@@ -4827,53 +4827,121 @@
       "costCapturedAt": "2026-11-30 03:00"
     },
     {
-      "cacheCreationTokens": 824377,
-      "cacheReadTokens": 25023394,
+      "cacheCreationTokens": 1352083,
+      "cacheReadTokens": 41970167,
       "date": "2026-11-30",
-      "inputTokens": 1398148,
+      "inputTokens": 2364715,
       "modelBreakdowns": [
         {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 8154847,
-          "cost": 2.957444699999998,
-          "inputTokens": 884885,
+          "cacheReadTokens": 9303999,
+          "cost": 3.4471698999999982,
+          "inputTokens": 1050845,
           "modelName": "gemini-4-argon",
-          "outputTokens": 30919
+          "outputTokens": 34403
         },
         {
-          "cacheCreationTokens": 824377,
-          "cacheReadTokens": 10771779,
-          "cost": 1.5230092859999995,
-          "inputTokens": 310138,
+          "cacheCreationTokens": 1352083,
+          "cacheReadTokens": 16956216,
+          "cost": 2.1860992709999993,
+          "inputTokens": 332509,
           "modelName": "fusion",
-          "outputTokens": 28173
+          "outputTokens": 55710
         },
         {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 6096768,
-          "cost": 0.0662439558,
-          "inputTokens": 203125,
+          "cacheReadTokens": 15709952,
+          "cost": 0.42446461200000013,
+          "inputTokens": 588887,
           "modelName": "deepseek-v4.1-flash-free",
-          "outputTokens": 8566
+          "outputTokens": 49175
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.008721832,
+          "inputTokens": 392474,
+          "modelName": "nvidia/nemotron-3.5-lightning",
+          "outputTokens": 6180
         }
       ],
       "modelsUsed": [
         "fusion",
         "gemini-4-argon",
-        "deepseek-v4.1-flash-free"
+        "deepseek-v4.1-flash-free",
+        "nvidia/nemotron-3.5-lightning"
       ],
-      "outputTokens": 67658,
-      "totalCost": 4.546697941800001,
-      "totalTokens": 27378490,
-      "costCapturedAt": "2026-11-30 03:00"
+      "outputTokens": 145468,
+      "totalCost": 6.066455614999996,
+      "totalTokens": 45993088,
+      "costCapturedAt": "2026-12-01 03:00"
+    },
+    {
+      "cacheCreationTokens": 856872,
+      "cacheReadTokens": 33166924,
+      "date": "2026-12-01",
+      "inputTokens": 561143,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 501411,
+          "cacheReadTokens": 14287523,
+          "cost": 12.550781600000004,
+          "inputTokens": 285,
+          "modelName": "gpt-6.2-astra",
+          "outputTokens": 29180
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 10808233,
+          "cost": 2.3910872999999992,
+          "inputTokens": 419812,
+          "modelName": "gemini-4-argon",
+          "outputTokens": 35834
+        },
+        {
+          "cacheCreationTokens": 274730,
+          "cacheReadTokens": 6872292,
+          "cost": 0.11776156999999998,
+          "inputTokens": 189,
+          "modelName": "gpt-6-luna",
+          "outputTokens": 14053
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 3328,
+          "cost": 0.044463768,
+          "inputTokens": 140794,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 653
+        },
+        {
+          "cacheCreationTokens": 80731,
+          "cacheReadTokens": 1195548,
+          "cost": 0.03511008,
+          "inputTokens": 63,
+          "modelName": "fusion",
+          "outputTokens": 4709
+        }
+      ],
+      "modelsUsed": [
+        "fusion",
+        "gemini-4-argon",
+        "gpt-6-luna",
+        "deepseek-v4.1-flash-free",
+        "gpt-6.2-astra"
+      ],
+      "outputTokens": 84429,
+      "totalCost": 15.139204317999999,
+      "totalTokens": 34703866,
+      "costCapturedAt": "2026-12-01 03:00"
     }
   ],
   "totals": {
-    "inputTokens": 515776375,
-    "outputTokens": 24296111,
-    "cacheCreationTokens": 23948622,
-    "cacheReadTokens": 7335970406,
-    "totalTokens": 7905260887,
-    "totalCost": 4616.837804808701
+    "inputTokens": 517304085,
+    "outputTokens": 24458350,
+    "cacheCreationTokens": 25333200,
+    "cacheReadTokens": 7386084103,
+    "totalTokens": 7958579351,
+    "totalCost": 4633.496766799902
   }
 }
