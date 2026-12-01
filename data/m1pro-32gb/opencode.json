@@ -3077,14 +3077,60 @@
       "totalCost": 0.46631139499999996,
       "totalTokens": 473464,
       "costCapturedAt": "2026-11-30 04:00"
+    },
+    {
+      "cacheCreationTokens": 92222,
+      "cacheReadTokens": 931503,
+      "date": "2026-12-01",
+      "inputTokens": 93,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 92222,
+          "cacheReadTokens": 931503,
+          "cost": 1.5072051999999998,
+          "inputTokens": 93,
+          "modelName": "gpt-6.2-astra",
+          "outputTokens": 5276
+        }
+      ],
+      "modelsUsed": [
+        "gpt-6.2-astra"
+      ],
+      "outputTokens": 5276,
+      "totalCost": 1.5072051999999998,
+      "totalTokens": 1029109,
+      "costCapturedAt": "2026-12-02 04:00"
+    },
+    {
+      "cacheCreationTokens": 280599,
+      "cacheReadTokens": 5566859,
+      "date": "2026-12-02",
+      "inputTokens": 414,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 280599,
+          "cacheReadTokens": 5566859,
+          "cost": 6.327045599999998,
+          "inputTokens": 414,
+          "modelName": "gpt-6.2-astra",
+          "outputTokens": 31934
+        }
+      ],
+      "modelsUsed": [
+        "gpt-6.2-astra"
+      ],
+      "outputTokens": 31934,
+      "totalCost": 6.327045599999998,
+      "totalTokens": 5880147,
+      "costCapturedAt": "2026-12-02 04:00"
     }
   ],
   "totals": {
-    "inputTokens": 277021666,
-    "outputTokens": 24485672,
-    "cacheCreationTokens": 17647274,
-    "cacheReadTokens": 5126737636,
-    "totalTokens": 5446865314,
-    "totalCost": 3597.132231030399
+    "inputTokens": 277022173,
+    "outputTokens": 24522882,
+    "cacheCreationTokens": 18020095,
+    "cacheReadTokens": 5133235998,
+    "totalTokens": 5453774570,
+    "totalCost": 3604.966481830399
   }
 }
