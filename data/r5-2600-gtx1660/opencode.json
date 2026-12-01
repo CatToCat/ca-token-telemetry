@@ -4877,18 +4877,18 @@
       "costCapturedAt": "2026-12-01 03:00"
     },
     {
-      "cacheCreationTokens": 856872,
-      "cacheReadTokens": 33166924,
+      "cacheCreationTokens": 1060826,
+      "cacheReadTokens": 41684225,
       "date": "2026-12-01",
-      "inputTokens": 561143,
+      "inputTokens": 1120815,
       "modelBreakdowns": [
         {
-          "cacheCreationTokens": 501411,
-          "cacheReadTokens": 14287523,
-          "cost": 12.550781600000004,
-          "inputTokens": 285,
+          "cacheCreationTokens": 519956,
+          "cacheReadTokens": 17200405,
+          "cost": 14.237248400000007,
+          "inputTokens": 408,
           "modelName": "gpt-6.2-astra",
-          "outputTokens": 29180
+          "outputTokens": 36543
         },
         {
           "cacheCreationTokens": 0,
@@ -4899,28 +4899,28 @@
           "outputTokens": 35834
         },
         {
+          "cacheCreationTokens": 266140,
+          "cacheReadTokens": 4783839,
+          "cost": 0.158614452,
+          "inputTokens": 308933,
+          "modelName": "fusion",
+          "outputTokens": 17839
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 2019456,
+          "cost": 0.15765783600000002,
+          "inputTokens": 391473,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 11021
+        },
+        {
           "cacheCreationTokens": 274730,
           "cacheReadTokens": 6872292,
           "cost": 0.11776156999999998,
           "inputTokens": 189,
           "modelName": "gpt-6-luna",
           "outputTokens": 14053
-        },
-        {
-          "cacheCreationTokens": 0,
-          "cacheReadTokens": 3328,
-          "cost": 0.044463768,
-          "inputTokens": 140794,
-          "modelName": "deepseek-v4.1-flash-free",
-          "outputTokens": 653
-        },
-        {
-          "cacheCreationTokens": 80731,
-          "cacheReadTokens": 1195548,
-          "cost": 0.03511008,
-          "inputTokens": 63,
-          "modelName": "fusion",
-          "outputTokens": 4709
         }
       ],
       "modelsUsed": [
@@ -4930,18 +4930,41 @@
         "deepseek-v4.1-flash-free",
         "gpt-6.2-astra"
       ],
-      "outputTokens": 84429,
-      "totalCost": 15.139204317999999,
-      "totalTokens": 34703866,
-      "costCapturedAt": "2026-12-01 03:00"
+      "outputTokens": 115290,
+      "totalCost": 17.062369557999997,
+      "totalTokens": 44039407,
+      "costCapturedAt": "2026-12-02 03:00"
+    },
+    {
+      "cacheCreationTokens": 198050,
+      "cacheReadTokens": 2131220,
+      "date": "2026-12-02",
+      "inputTokens": 117,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 198050,
+          "cacheReadTokens": 2131220,
+          "cost": 0.2895092235,
+          "inputTokens": 117,
+          "modelName": "fusion",
+          "outputTokens": 17774
+        }
+      ],
+      "modelsUsed": [
+        "fusion"
+      ],
+      "outputTokens": 17774,
+      "totalCost": 0.2895092235,
+      "totalTokens": 2349754,
+      "costCapturedAt": "2026-12-02 03:00"
     }
   ],
   "totals": {
-    "inputTokens": 517304085,
-    "outputTokens": 24458350,
-    "cacheCreationTokens": 25333200,
-    "cacheReadTokens": 7386084103,
-    "totalTokens": 7958579351,
-    "totalCost": 4633.496766799902
+    "inputTokens": 517863874,
+    "outputTokens": 24506985,
+    "cacheCreationTokens": 25735204,
+    "cacheReadTokens": 7396732624,
+    "totalTokens": 7970264646,
+    "totalCost": 4635.7094412634015
   }
 }
