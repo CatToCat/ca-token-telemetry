@@ -5105,9 +5105,9 @@
     },
     {
       "cacheCreationTokens": 526707,
-      "cacheReadTokens": 19216316,
+      "cacheReadTokens": 20503519,
       "date": "2026-12-04",
-      "inputTokens": 4898751,
+      "inputTokens": 5166052,
       "modelBreakdowns": [
         {
           "cacheCreationTokens": 0,
@@ -5124,6 +5124,14 @@
           "inputTokens": 1779672,
           "modelName": "deepseek-v4.1-flash",
           "outputTokens": 14162
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1287203,
+          "cost": 0.31303972500000005,
+          "inputTokens": 267301,
+          "modelName": "gemini-3.7-flash",
+          "outputTokens": 2934
         },
         {
           "cacheCreationTokens": 464441,
@@ -5166,20 +5174,21 @@
         "nemotron-3.5-lightning-free",
         "fusion",
         "hy4flash-free",
-        "gemini-4-argon"
+        "gemini-4-argon",
+        "gemini-3.7-flash"
       ],
-      "outputTokens": 32541,
-      "totalCost": 3.8071416389999997,
-      "totalTokens": 24719534,
-      "costCapturedAt": "2026-12-04 03:00"
+      "outputTokens": 35475,
+      "totalCost": 4.120181364,
+      "totalTokens": 26278311,
+      "costCapturedAt": "2026-12-05 03:00"
     }
   ],
   "totals": {
-    "inputTokens": 537013110,
-    "outputTokens": 25184260,
+    "inputTokens": 537280411,
+    "outputTokens": 25187194,
     "cacheCreationTokens": 33613320,
-    "cacheReadTokens": 7684287950,
-    "totalTokens": 8286108032,
-    "totalCost": 4677.256829118402
+    "cacheReadTokens": 7685575153,
+    "totalTokens": 8287666809,
+    "totalCost": 4677.569868843401
   }
 }
