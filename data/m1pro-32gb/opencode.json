@@ -3157,26 +3157,66 @@
       "costCapturedAt": "2026-12-04 04:00"
     },
     {
-      "cacheCreationTokens": 693051,
-      "cacheReadTokens": 8925963,
+      "cacheCreationTokens": 1173379,
+      "cacheReadTokens": 14365404,
       "date": "2026-12-04",
-      "inputTokens": 204837,
+      "inputTokens": 260613,
       "modelBreakdowns": [
         {
-          "cacheCreationTokens": 89698,
-          "cacheReadTokens": 2565207,
-          "cost": 2.0938628000000006,
-          "inputTokens": 1320,
+          "cacheCreationTokens": 100773,
+          "cacheReadTokens": 2654612,
+          "cost": 2.3082148000000005,
+          "inputTokens": 1350,
           "modelName": "gpt-6.2-astra",
-          "outputTokens": 3760
+          "outputTokens": 5450
         },
         {
-          "cacheCreationTokens": 603353,
-          "cacheReadTokens": 6360756,
-          "cost": 0.944515161,
-          "inputTokens": 116132,
+          "cacheCreationTokens": 1072606,
+          "cacheReadTokens": 11710792,
+          "cost": 1.280738367000001,
+          "inputTokens": 124944,
           "modelName": "fusion",
-          "outputTokens": 30479
+          "outputTokens": 62089
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.014319,
+          "inputTokens": 9416,
+          "modelName": "gemini-4-hydrogen",
+          "outputTokens": 2
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.00716175,
+          "inputTokens": 9379,
+          "modelName": "gemini-3.8-flash",
+          "outputTokens": 1
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.007158,
+          "inputTokens": 9379,
+          "modelName": "gemini-3.6-flash",
+          "outputTokens": 1
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.004932,
+          "inputTokens": 9378,
+          "modelName": "gemini-3-flash-preview",
+          "outputTokens": 1
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0028171,
+          "inputTokens": 9382,
+          "modelName": "gemini-3.5-flash-lite",
+          "outputTokens": 1
         },
         {
           "cacheCreationTokens": 0,
@@ -3191,20 +3231,75 @@
       "modelsUsed": [
         "fusion",
         "hy4flash-free",
-        "gpt-6.2-astra"
+        "gpt-6.2-astra",
+        "gemini-3.8-flash",
+        "gemini-4-hydrogen",
+        "gemini-3-flash-preview",
+        "gemini-3.5-flash-lite",
+        "gemini-3.6-flash"
       ],
-      "outputTokens": 34868,
-      "totalCost": 3.0383779609999992,
-      "totalTokens": 9874136,
-      "costCapturedAt": "2026-12-04 04:00"
+      "outputTokens": 68174,
+      "totalCost": 3.6253410170000007,
+      "totalTokens": 15900981,
+      "costCapturedAt": "2026-12-05 04:00"
+    },
+    {
+      "cacheCreationTokens": 939359,
+      "cacheReadTokens": 14332785,
+      "date": "2026-12-05",
+      "inputTokens": 31278,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 939359,
+          "cacheReadTokens": 14332785,
+          "cost": 1.268967554999999,
+          "inputTokens": 1820,
+          "modelName": "fusion",
+          "outputTokens": 50389
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.014319,
+          "inputTokens": 9416,
+          "modelName": "gemini-4-hydrogen",
+          "outputTokens": 2
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.00799875,
+          "inputTokens": 10660,
+          "modelName": "gemini-3.8-flash",
+          "outputTokens": 1
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0028171,
+          "inputTokens": 9382,
+          "modelName": "gemini-3.5-flash-lite",
+          "outputTokens": 1
+        }
+      ],
+      "modelsUsed": [
+        "fusion",
+        "gemini-3.5-flash-lite",
+        "gemini-4-hydrogen",
+        "gemini-3.8-flash"
+      ],
+      "outputTokens": 50393,
+      "totalCost": 1.2941024049999992,
+      "totalTokens": 15377327,
+      "costCapturedAt": "2026-12-05 04:00"
     }
   ],
   "totals": {
-    "inputTokens": 277253717,
-    "outputTokens": 24558115,
-    "cacheCreationTokens": 18723081,
-    "cacheReadTokens": 5142161961,
-    "totalTokens": 5463685713,
-    "totalCost": 3608.107904096399
+    "inputTokens": 277340771,
+    "outputTokens": 24641814,
+    "cacheCreationTokens": 20142768,
+    "cacheReadTokens": 5161934187,
+    "totalTokens": 5485089885,
+    "totalCost": 3609.9889695573993
   }
 }
