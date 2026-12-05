@@ -5181,14 +5181,69 @@
       "totalCost": 4.120181364,
       "totalTokens": 26278311,
       "costCapturedAt": "2026-12-05 03:00"
+    },
+    {
+      "cacheCreationTokens": 41097,
+      "cacheReadTokens": 1441883,
+      "date": "2026-12-05",
+      "inputTokens": 278904,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1331429,
+          "cost": 0.3236976749999999,
+          "inputTokens": 278889,
+          "modelName": "gemini-3.7-flash",
+          "outputTokens": 2801
+        },
+        {
+          "cacheCreationTokens": 41097,
+          "cacheReadTokens": 110454,
+          "cost": 0.064925055,
+          "inputTokens": 15,
+          "modelName": "fusion",
+          "outputTokens": 2906
+        }
+      ],
+      "modelsUsed": [
+        "gemini-3.7-flash",
+        "fusion"
+      ],
+      "outputTokens": 5707,
+      "totalCost": 0.3886227299999999,
+      "totalTokens": 1768843,
+      "costCapturedAt": "2026-12-06 03:00"
+    },
+    {
+      "cacheCreationTokens": 372570,
+      "cacheReadTokens": 5823040,
+      "date": "2026-12-06",
+      "inputTokens": 471,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 372570,
+          "cacheReadTokens": 5823040,
+          "cost": 0.4240653795000003,
+          "inputTokens": 471,
+          "modelName": "fusion",
+          "outputTokens": 22794
+        }
+      ],
+      "modelsUsed": [
+        "fusion"
+      ],
+      "outputTokens": 22794,
+      "totalCost": 0.4240653795000003,
+      "totalTokens": 6248458,
+      "costCapturedAt": "2026-12-06 03:00"
     }
   ],
   "totals": {
-    "inputTokens": 537280411,
-    "outputTokens": 25187194,
-    "cacheCreationTokens": 33613320,
-    "cacheReadTokens": 7685575153,
-    "totalTokens": 8287666809,
-    "totalCost": 4677.569868843401
+    "inputTokens": 537559786,
+    "outputTokens": 25215695,
+    "cacheCreationTokens": 34026987,
+    "cacheReadTokens": 7692840076,
+    "totalTokens": 8295684110,
+    "totalCost": 4678.382556952901
   }
 }
