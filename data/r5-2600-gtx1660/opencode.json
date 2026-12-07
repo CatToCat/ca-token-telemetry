@@ -5236,14 +5236,78 @@
       "totalCost": 0.42857940600000033,
       "totalTokens": 6313778,
       "costCapturedAt": "2026-12-07 03:00"
+    },
+    {
+      "cacheCreationTokens": 1509550,
+      "cacheReadTokens": 41349357,
+      "date": "2026-12-07",
+      "inputTokens": 1807872,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 1509550,
+          "cacheReadTokens": 13532626,
+          "cost": 1.5270971670000002,
+          "inputTokens": 13947,
+          "modelName": "fusion",
+          "outputTokens": 83499
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 3831195,
+          "cost": 0.7924233749999999,
+          "inputTokens": 628150,
+          "modelName": "gemini-3.7-flash",
+          "outputTokens": 4689
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 23985536,
+          "cost": 0.3852230066000002,
+          "inputTokens": 1165775,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 80737
+        }
+      ],
+      "modelsUsed": [
+        "fusion",
+        "deepseek-v4.1-flash-free",
+        "gemini-3.7-flash"
+      ],
+      "outputTokens": 168925,
+      "totalCost": 2.704743548600001,
+      "totalTokens": 45035328,
+      "costCapturedAt": "2026-12-08 03:00"
+    },
+    {
+      "cacheCreationTokens": 106720,
+      "cacheReadTokens": 199817,
+      "date": "2026-12-08",
+      "inputTokens": 23430,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 106720,
+          "cacheReadTokens": 199817,
+          "cost": 0.12262250699999999,
+          "inputTokens": 23430,
+          "modelName": "fusion",
+          "outputTokens": 1425
+        }
+      ],
+      "modelsUsed": [
+        "fusion"
+      ],
+      "outputTokens": 1425,
+      "totalCost": 0.12262250699999999,
+      "totalTokens": 331672,
+      "costCapturedAt": "2026-12-08 03:00"
     }
   ],
   "totals": {
-    "inputTokens": 537559801,
-    "outputTokens": 25216431,
-    "cacheCreationTokens": 34054602,
-    "cacheReadTokens": 7692875347,
-    "totalTokens": 8295749430,
-    "totalCost": 4678.387070979401
+    "inputTokens": 539391103,
+    "outputTokens": 25386781,
+    "cacheCreationTokens": 35670872,
+    "cacheReadTokens": 7734424521,
+    "totalTokens": 8341116430,
+    "totalCost": 4681.2144370350015
   }
 }
