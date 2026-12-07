@@ -3317,35 +3317,35 @@
       "costCapturedAt": "2026-12-06 04:00"
     },
     {
-      "cacheCreationTokens": 349119,
-      "cacheReadTokens": 21588712,
+      "cacheCreationTokens": 507285,
+      "cacheReadTokens": 23810526,
       "date": "2026-12-07",
-      "inputTokens": 866,
+      "inputTokens": 96838,
       "modelBreakdowns": [
         {
-          "cacheCreationTokens": 349119,
-          "cacheReadTokens": 21588712,
-          "cost": 1.1133853289999998,
-          "inputTokens": 866,
+          "cacheCreationTokens": 507285,
+          "cacheReadTokens": 23810526,
+          "cost": 1.2304129949999993,
+          "inputTokens": 96838,
           "modelName": "fusion",
-          "outputTokens": 44988
+          "outputTokens": 57306
         }
       ],
       "modelsUsed": [
         "fusion"
       ],
-      "outputTokens": 44988,
-      "totalCost": 1.1133853289999998,
-      "totalTokens": 22036500,
-      "costCapturedAt": "2026-12-07 04:00"
+      "outputTokens": 57306,
+      "totalCost": 1.2304129949999993,
+      "totalTokens": 24543119,
+      "costCapturedAt": "2026-12-08 04:00"
     }
   ],
   "totals": {
-    "inputTokens": 277650998,
-    "outputTokens": 24889330,
-    "cacheCreationTokens": 23575218,
-    "cacheReadTokens": 5265199302,
-    "totalTokens": 5592511241,
-    "totalCost": 3617.007997615899
+    "inputTokens": 277746970,
+    "outputTokens": 24901648,
+    "cacheCreationTokens": 23733384,
+    "cacheReadTokens": 5267421116,
+    "totalTokens": 5595017860,
+    "totalCost": 3617.125025281899
   }
 }
