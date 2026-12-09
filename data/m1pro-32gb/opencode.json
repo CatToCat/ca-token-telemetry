@@ -3370,14 +3370,69 @@
       "totalCost": 0.5057934124999999,
       "totalTokens": 3118035,
       "costCapturedAt": "2026-12-09 04:00"
+    },
+    {
+      "cacheCreationTokens": 14613,
+      "cacheReadTokens": 29010,
+      "date": "2026-12-09",
+      "inputTokens": 18,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 14613,
+          "cacheReadTokens": 29010,
+          "cost": 0.011576906999999999,
+          "inputTokens": 18,
+          "modelName": "fusion",
+          "outputTokens": 415
+        }
+      ],
+      "modelsUsed": [
+        "fusion"
+      ],
+      "outputTokens": 415,
+      "totalCost": 0.011576906999999999,
+      "totalTokens": 44321,
+      "costCapturedAt": "2026-12-10 04:00"
+    },
+    {
+      "cacheCreationTokens": 796468,
+      "cacheReadTokens": 18773725,
+      "date": "2026-12-10",
+      "inputTokens": 1103989,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 422955,
+          "cacheReadTokens": 11400895,
+          "cost": 13.775836000000005,
+          "inputTokens": 351,
+          "modelName": "gpt-6.2-astra",
+          "outputTokens": 63068
+        },
+        {
+          "cacheCreationTokens": 373513,
+          "cacheReadTokens": 7372830,
+          "cost": 0.40047444450000014,
+          "inputTokens": 1103638,
+          "modelName": "fusion",
+          "outputTokens": 44225
+        }
+      ],
+      "modelsUsed": [
+        "fusion",
+        "gpt-6.2-astra"
+      ],
+      "outputTokens": 107293,
+      "totalCost": 14.176310444500004,
+      "totalTokens": 20856751,
+      "costCapturedAt": "2026-12-10 04:00"
     }
   ],
   "totals": {
-    "inputTokens": 277949059,
-    "outputTokens": 24936262,
-    "cacheCreationTokens": 23983921,
-    "cacheReadTokens": 5270039507,
-    "totalTokens": 5598135895,
-    "totalCost": 3617.6308186943993
+    "inputTokens": 279053066,
+    "outputTokens": 25043970,
+    "cacheCreationTokens": 24795002,
+    "cacheReadTokens": 5288842242,
+    "totalTokens": 5619036967,
+    "totalCost": 3631.818706045899
   }
 }
