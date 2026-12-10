@@ -3395,44 +3395,44 @@
       "costCapturedAt": "2026-12-10 04:00"
     },
     {
-      "cacheCreationTokens": 796468,
-      "cacheReadTokens": 18773725,
+      "cacheCreationTokens": 872036,
+      "cacheReadTokens": 20054589,
       "date": "2026-12-10",
-      "inputTokens": 1103989,
+      "inputTokens": 1104112,
       "modelBreakdowns": [
         {
-          "cacheCreationTokens": 422955,
-          "cacheReadTokens": 11400895,
-          "cost": 13.775836000000005,
-          "inputTokens": 351,
+          "cacheCreationTokens": 473195,
+          "cacheReadTokens": 12577336,
+          "cost": 15.38385240000001,
+          "inputTokens": 441,
           "modelName": "gpt-6.2-astra",
-          "outputTokens": 63068
+          "outputTokens": 70328
         },
         {
-          "cacheCreationTokens": 373513,
-          "cacheReadTokens": 7372830,
-          "cost": 0.40047444450000014,
-          "inputTokens": 1103638,
+          "cacheCreationTokens": 398841,
+          "cacheReadTokens": 7477253,
+          "cost": 0.4469946795000002,
+          "inputTokens": 1103671,
           "modelName": "fusion",
-          "outputTokens": 44225
+          "outputTokens": 46198
         }
       ],
       "modelsUsed": [
         "fusion",
         "gpt-6.2-astra"
       ],
-      "outputTokens": 107293,
-      "totalCost": 14.176310444500004,
-      "totalTokens": 20856751,
-      "costCapturedAt": "2026-12-10 04:00"
+      "outputTokens": 116526,
+      "totalCost": 15.830847079500005,
+      "totalTokens": 22232119,
+      "costCapturedAt": "2026-12-11 04:00"
     }
   ],
   "totals": {
-    "inputTokens": 279053066,
-    "outputTokens": 25043970,
-    "cacheCreationTokens": 24795002,
-    "cacheReadTokens": 5288842242,
-    "totalTokens": 5619036967,
-    "totalCost": 3631.818706045899
+    "inputTokens": 279053189,
+    "outputTokens": 25053203,
+    "cacheCreationTokens": 24870570,
+    "cacheReadTokens": 5290123106,
+    "totalTokens": 5620412335,
+    "totalCost": 3633.473242680899
   }
 }
