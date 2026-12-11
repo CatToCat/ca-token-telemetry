@@ -5459,43 +5459,75 @@
     },
     {
       "cacheCreationTokens": 0,
-      "cacheReadTokens": 14439440,
+      "cacheReadTokens": 69378046,
       "date": "2026-12-11",
-      "inputTokens": 720345,
+      "inputTokens": 7364137,
       "modelBreakdowns": [
         {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 4981392,
-          "cost": 0.7189606499999999,
-          "inputTokens": 415195,
-          "modelName": "gemini-3.7-flash",
-          "outputTokens": 9056
+          "cacheReadTokens": 32464128,
+          "cost": 1.8597655679999994,
+          "inputTokens": 4758108,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 91259
         },
         {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 9458048,
-          "cost": 0.33306328799999996,
-          "inputTokens": 305150,
+          "cacheReadTokens": 8192126,
+          "cost": 1.3538164499999996,
+          "inputTokens": 856901,
+          "modelName": "gemini-3.7-flash",
+          "outputTokens": 19029
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 28721792,
+          "cost": 1.295396352,
+          "inputTokens": 1749128,
           "modelName": "deepseek-v4.1-flash-free",
-          "outputTokens": 47332
+          "outputTokens": 152394
         }
       ],
       "modelsUsed": [
         "deepseek-v4.1-flash-free",
-        "gemini-3.7-flash"
+        "gemini-3.7-flash",
+        "deepseek-v4.1-flash"
       ],
-      "outputTokens": 56388,
-      "totalCost": 1.052023938,
-      "totalTokens": 15322816,
-      "costCapturedAt": "2026-12-11 03:02"
+      "outputTokens": 262682,
+      "totalCost": 4.5089783699999995,
+      "totalTokens": 77464541,
+      "costCapturedAt": "2026-12-12 03:01"
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 1975808,
+      "date": "2026-12-12",
+      "inputTokens": 286137,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1975808,
+          "cost": 0.10987114799999997,
+          "inputTokens": 286137,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 4830
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free"
+      ],
+      "outputTokens": 4830,
+      "totalCost": 0.10987114799999997,
+      "totalTokens": 2272091,
+      "costCapturedAt": "2026-12-12 03:01"
     }
   ],
   "totals": {
-    "inputTokens": 554113980,
-    "outputTokens": 26272948,
+    "inputTokens": 561043909,
+    "outputTokens": 26484072,
     "cacheCreationTokens": 43145619,
-    "cacheReadTokens": 8005883811,
-    "totalTokens": 8636780761,
-    "totalCost": 4737.711039524102
+    "cacheReadTokens": 8062798225,
+    "totalTokens": 8701194577,
+    "totalCost": 4741.277865104101
   }
 }
