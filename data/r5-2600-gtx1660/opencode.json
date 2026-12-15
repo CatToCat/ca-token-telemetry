@@ -5595,44 +5595,103 @@
       "costCapturedAt": "2026-12-15 03:01"
     },
     {
-      "cacheCreationTokens": 0,
-      "cacheReadTokens": 47504748,
+      "cacheCreationTokens": 358621,
+      "cacheReadTokens": 167430860,
       "date": "2026-12-15",
-      "inputTokens": 1378283,
+      "inputTokens": 7698267,
       "modelBreakdowns": [
         {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 46765548,
-          "cost": 4.673399850000002,
-          "inputTokens": 1090945,
+          "cacheReadTokens": 105602472,
+          "cost": 10.496098650000004,
+          "inputTokens": 2522386,
           "modelName": "gemini-3.7-flash",
-          "outputTokens": 65046
+          "outputTokens": 115071
         },
         {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 739200,
-          "cost": 0.10884780000000002,
-          "inputTokens": 287338,
+          "cacheReadTokens": 55948287,
+          "cost": 2.0778071220000025,
+          "inputTokens": 3924994,
           "modelName": "deepseek-v4.1-flash-free",
-          "outputTokens": 6637
+          "outputTokens": 194742
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 2758528,
+          "cost": 0.42050536800000005,
+          "inputTokens": 1043478,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 26234
+        },
+        {
+          "cacheCreationTokens": 358621,
+          "cacheReadTokens": 3121573,
+          "cost": 0.3358334565000001,
+          "inputTokens": 196749,
+          "modelName": "fusion",
+          "outputTokens": 29941
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.032080000000000004,
+          "inputTokens": 10660,
+          "modelName": "watsonx/mistralai/mistral-medium-2505",
+          "outputTokens": 10
         }
       ],
       "modelsUsed": [
         "gemini-3.7-flash",
-        "deepseek-v4.1-flash-free"
+        "deepseek-v4.1-flash-free",
+        "deepseek-v4.1-flash",
+        "watsonx/mistralai/mistral-medium-2505",
+        "fusion"
       ],
-      "outputTokens": 71683,
-      "totalCost": 4.782247650000002,
-      "totalTokens": 48990947,
-      "costCapturedAt": "2026-12-15 03:01"
+      "outputTokens": 365998,
+      "totalCost": 13.362324596500033,
+      "totalTokens": 176265084,
+      "costCapturedAt": "2026-12-16 03:01"
+    },
+    {
+      "cacheCreationTokens": 286911,
+      "cacheReadTokens": 6896095,
+      "date": "2026-12-16",
+      "inputTokens": 564365,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 2075461,
+          "cost": 0.649858575,
+          "inputTokens": 562212,
+          "modelName": "gemini-3.7-flash",
+          "outputTokens": 8100
+        },
+        {
+          "cacheCreationTokens": 286911,
+          "cacheReadTokens": 4820634,
+          "cost": 0.6050205675,
+          "inputTokens": 2153,
+          "modelName": "fusion",
+          "outputTokens": 23236
+        }
+      ],
+      "modelsUsed": [
+        "gemini-3.7-flash",
+        "fusion"
+      ],
+      "outputTokens": 31336,
+      "totalCost": 1.2548791425000005,
+      "totalTokens": 7797869,
+      "costCapturedAt": "2026-12-16 03:01"
     }
   ],
   "totals": {
-    "inputTokens": 572917591,
-    "outputTokens": 26892418,
-    "cacheCreationTokens": 43145619,
-    "cacheReadTokens": 8234688736,
-    "totalTokens": 8885884552,
-    "totalCost": 4758.263485859101
+    "inputTokens": 579801940,
+    "outputTokens": 27218069,
+    "cacheCreationTokens": 43791151,
+    "cacheReadTokens": 8361510943,
+    "totalTokens": 9020956558,
+    "totalCost": 4768.098441948101
   }
 }
