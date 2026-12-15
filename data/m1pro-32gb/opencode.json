@@ -3450,18 +3450,18 @@
       "costCapturedAt": "2026-12-15 04:00"
     },
     {
-      "cacheCreationTokens": 251607,
-      "cacheReadTokens": 6760642,
+      "cacheCreationTokens": 565329,
+      "cacheReadTokens": 9955601,
       "date": "2026-12-15",
-      "inputTokens": 15189,
+      "inputTokens": 62045,
       "modelBreakdowns": [
         {
-          "cacheCreationTokens": 251607,
-          "cacheReadTokens": 6760642,
-          "cost": 0.20856962249999997,
-          "inputTokens": 7243,
+          "cacheCreationTokens": 565329,
+          "cacheReadTokens": 9955601,
+          "cost": 0.8479843199999999,
+          "inputTokens": 54099,
           "modelName": "fusion",
-          "outputTokens": 31272
+          "outputTokens": 73489
         },
         {
           "cacheCreationTokens": 0,
@@ -3476,18 +3476,18 @@
         "gemini-3.7-flash",
         "fusion"
       ],
-      "outputTokens": 31472,
-      "totalCost": 0.21611537249999996,
-      "totalTokens": 7085160,
-      "costCapturedAt": "2026-12-15 04:00"
+      "outputTokens": 73689,
+      "totalCost": 0.8555300700000001,
+      "totalTokens": 10691508,
+      "costCapturedAt": "2026-12-16 04:00"
     }
   ],
   "totals": {
-    "inputTokens": 279101038,
-    "outputTokens": 25086396,
-    "cacheCreationTokens": 25122177,
-    "cacheReadTokens": 5296928981,
-    "totalTokens": 5627578069,
-    "totalCost": 3633.727299278399
+    "inputTokens": 279147894,
+    "outputTokens": 25128613,
+    "cacheCreationTokens": 25435899,
+    "cacheReadTokens": 5300123940,
+    "totalTokens": 5631184417,
+    "totalCost": 3634.366713975899
   }
 }
