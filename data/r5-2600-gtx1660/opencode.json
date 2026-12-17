@@ -5695,35 +5695,85 @@
       "costCapturedAt": "2026-12-17 03:01"
     },
     {
-      "cacheCreationTokens": 0,
-      "cacheReadTokens": 2980797,
+      "cacheCreationTokens": 710898,
+      "cacheReadTokens": 23327519,
       "date": "2026-12-17",
-      "inputTokens": 243063,
+      "inputTokens": 704415,
       "modelBreakdowns": [
         {
+          "cacheCreationTokens": 710898,
+          "cacheReadTokens": 17324529,
+          "cost": 1.0423170764999998,
+          "inputTokens": 360,
+          "modelName": "fusion",
+          "outputTokens": 36832
+        },
+        {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 2980797,
-          "cost": 0.43296952499999997,
-          "inputTokens": 243063,
+          "cacheReadTokens": 5660590,
+          "cost": 0.8716597500000001,
+          "inputTokens": 480969,
           "modelName": "gemini-3.7-flash",
-          "outputTokens": 4430
+          "outputTokens": 9767
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 342400,
+          "cost": 0.07241460000000001,
+          "inputTokens": 223086,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 2570
         }
       ],
       "modelsUsed": [
-        "gemini-3.7-flash"
+        "gemini-3.7-flash",
+        "fusion",
+        "deepseek-v4.1-flash-free"
       ],
-      "outputTokens": 4430,
-      "totalCost": 0.43296952499999997,
-      "totalTokens": 3231090,
-      "costCapturedAt": "2026-12-17 03:01"
+      "outputTokens": 49169,
+      "totalCost": 1.9863914265000011,
+      "totalTokens": 24815464,
+      "costCapturedAt": "2026-12-18 03:02"
+    },
+    {
+      "cacheCreationTokens": 98018,
+      "cacheReadTokens": 3906672,
+      "date": "2026-12-18",
+      "inputTokens": 251554,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1286512,
+          "cost": 0.22494540000000002,
+          "inputTokens": 140236,
+          "modelName": "gemini-3.7-flash",
+          "outputTokens": 1894
+        },
+        {
+          "cacheCreationTokens": 98018,
+          "cacheReadTokens": 2620160,
+          "cost": 0.04119425100000001,
+          "inputTokens": 111318,
+          "modelName": "fusion",
+          "outputTokens": 8016
+        }
+      ],
+      "modelsUsed": [
+        "gemini-3.7-flash",
+        "fusion"
+      ],
+      "outputTokens": 9910,
+      "totalCost": 0.26613965100000003,
+      "totalTokens": 4276710,
+      "costCapturedAt": "2026-12-18 03:02"
     }
   ],
   "totals": {
-    "inputTokens": 580595744,
-    "outputTokens": 27233117,
-    "cacheCreationTokens": 43791151,
-    "cacheReadTokens": 8366447911,
-    "totalTokens": 9026714732,
-    "totalCost": 4768.912596696101
+    "inputTokens": 581308650,
+    "outputTokens": 27287766,
+    "cacheCreationTokens": 44600067,
+    "cacheReadTokens": 8390701305,
+    "totalTokens": 9052575816,
+    "totalCost": 4770.732158248601
   }
 }
