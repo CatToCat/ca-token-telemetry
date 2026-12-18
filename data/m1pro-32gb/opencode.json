@@ -3687,35 +3687,94 @@
       "costCapturedAt": "2026-12-18 04:02"
     },
     {
-      "cacheCreationTokens": 0,
-      "cacheReadTokens": 863744,
+      "cacheCreationTokens": 4237545,
+      "cacheReadTokens": 130464605,
       "date": "2026-12-18",
-      "inputTokens": 6350,
+      "inputTokens": 1895509,
       "modelBreakdowns": [
         {
+          "cacheCreationTokens": 2685493,
+          "cacheReadTokens": 32507967,
+          "cost": 59.72334544000001,
+          "inputTokens": 528,
+          "modelName": "claude-opus-5-5",
+          "outputTokens": 108186
+        },
+        {
+          "cacheCreationTokens": 1552052,
+          "cacheReadTokens": 80466334,
+          "cost": 34.44831115000001,
+          "inputTokens": 1390554,
+          "modelName": "gpt-6.2-sol",
+          "outputTokens": 92051
+        },
+        {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 863744,
-          "cost": 0.0052974164,
-          "inputTokens": 6350,
+          "cacheReadTokens": 17490304,
+          "cost": 0.43726592399999975,
+          "inputTokens": 504427,
           "modelName": "deepseek-v4.1-flash-free",
-          "outputTokens": 1651
+          "outputTokens": 59680
         }
       ],
       "modelsUsed": [
-        "deepseek-v4.1-flash-free"
+        "deepseek-v4.1-flash-free",
+        "claude-opus-5-5",
+        "gpt-6.2-sol"
       ],
-      "outputTokens": 1651,
-      "totalCost": 0.0052974164,
-      "totalTokens": 872732,
-      "costCapturedAt": "2026-12-18 04:02"
+      "outputTokens": 259917,
+      "totalCost": 94.60892251400008,
+      "totalTokens": 138752278,
+      "costCapturedAt": "2026-12-19 04:00"
+    },
+    {
+      "cacheCreationTokens": 1644657,
+      "cacheReadTokens": 49123367,
+      "date": "2026-12-19",
+      "inputTokens": 1200531,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 1077408,
+          "cacheReadTokens": 7557224,
+          "cost": 14.005346079999999,
+          "inputTokens": 122,
+          "modelName": "claude-opus-5-5",
+          "outputTokens": 29092
+        },
+        {
+          "cacheCreationTokens": 567249,
+          "cacheReadTokens": 32121535,
+          "cost": 11.662639450000002,
+          "inputTokens": 888991,
+          "modelName": "gpt-6.2-sol",
+          "outputTokens": 65728
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 9444608,
+          "cost": 0.25502344799999993,
+          "inputTokens": 311418,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 26372
+        }
+      ],
+      "modelsUsed": [
+        "gpt-6.2-sol",
+        "deepseek-v4.1-flash-free",
+        "claude-opus-5-5"
+      ],
+      "outputTokens": 121192,
+      "totalCost": 25.923008978000016,
+      "totalTokens": 52486030,
+      "costCapturedAt": "2026-12-19 04:00"
     }
   ],
   "totals": {
-    "inputTokens": 279439762,
-    "outputTokens": 25158792,
-    "cacheCreationTokens": 26449229,
-    "cacheReadTokens": 5305754686,
-    "totalTokens": 5638177129,
-    "totalCost": 3637.2890467029993
+    "inputTokens": 282529452,
+    "outputTokens": 25538250,
+    "cacheCreationTokens": 32331431,
+    "cacheReadTokens": 5484478914,
+    "totalTokens": 5828542705,
+    "totalCost": 3757.815680778599
   }
 }
