@@ -5795,44 +5795,85 @@
       "costCapturedAt": "2026-12-19 03:01"
     },
     {
-      "cacheCreationTokens": 135243,
-      "cacheReadTokens": 1968751,
+      "cacheCreationTokens": 1847509,
+      "cacheReadTokens": 19358631,
       "date": "2026-12-19",
-      "inputTokens": 109566,
+      "inputTokens": 626538,
       "modelBreakdowns": [
         {
-          "cacheCreationTokens": 135243,
-          "cacheReadTokens": 850799,
-          "cost": 1.6494574799999997,
-          "inputTokens": 58,
+          "cacheCreationTokens": 1847509,
+          "cacheReadTokens": 16582920,
+          "cost": 22.316735099999995,
+          "inputTokens": 458,
           "modelName": "claude-opus-5-5",
-          "outputTokens": 32645
+          "outputTokens": 230001
         },
         {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 1117952,
-          "cost": 0.08157571199999998,
-          "inputTokens": 109508,
+          "cacheReadTokens": 740767,
+          "cost": 0.25553602499999994,
+          "inputTokens": 236238,
+          "modelName": "gemini-3.7-flash",
+          "outputTokens": 2877
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 2034944,
+          "cost": 0.19064906400000003,
+          "inputTokens": 389842,
           "modelName": "deepseek-v4.1-flash-free",
-          "outputTokens": 18699
+          "outputTokens": 25995
+        }
+      ],
+      "modelsUsed": [
+        "claude-opus-5-5",
+        "deepseek-v4.1-flash-free",
+        "gemini-3.7-flash"
+      ],
+      "outputTokens": 258873,
+      "totalCost": 22.762920188999992,
+      "totalTokens": 22276596,
+      "costCapturedAt": "2026-12-20 03:01"
+    },
+    {
+      "cacheCreationTokens": 462288,
+      "cacheReadTokens": 1126033,
+      "date": "2026-12-20",
+      "inputTokens": 38461,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 462288,
+          "cacheReadTokens": 798865,
+          "cost": 10.417348699999998,
+          "inputTokens": 56,
+          "modelName": "claude-opus-5-5",
+          "outputTokens": 10111
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 327168,
+          "cost": 0.018388908,
+          "inputTokens": 38405,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 2147
         }
       ],
       "modelsUsed": [
         "claude-opus-5-5",
         "deepseek-v4.1-flash-free"
       ],
-      "outputTokens": 51344,
-      "totalCost": 1.7310331920000002,
-      "totalTokens": 2281218,
-      "costCapturedAt": "2026-12-19 03:01"
+      "outputTokens": 12258,
+      "totalCost": 10.435737607999998,
+      "totalTokens": 1980813,
+      "costCapturedAt": "2026-12-20 03:01"
     }
   ],
   "totals": {
-    "inputTokens": 581914242,
-    "outputTokens": 27360713,
-    "cacheCreationTokens": 44893885,
-    "cacheReadTokens": 8396581814,
-    "totalTokens": 9059448956,
-    "totalCost": 4774.1498548566005
+    "inputTokens": 582469675,
+    "outputTokens": 27580500,
+    "cacheCreationTokens": 47068439,
+    "cacheReadTokens": 8415097727,
+    "totalTokens": 9081425147,
+    "totalCost": 4805.617479461601
   }
 }
