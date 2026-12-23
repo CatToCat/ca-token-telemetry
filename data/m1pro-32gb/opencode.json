@@ -3840,14 +3840,37 @@
       "totalCost": 27.110623716000024,
       "totalTokens": 47446155,
       "costCapturedAt": "2026-12-22 04:00"
+    },
+    {
+      "cacheCreationTokens": 2396,
+      "cacheReadTokens": 0,
+      "date": "2026-12-23",
+      "inputTokens": 7645,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 2396,
+          "cacheReadTokens": 0,
+          "cost": 0.025322,
+          "inputTokens": 7645,
+          "modelName": "gpt-6.2-sol",
+          "outputTokens": 174
+        }
+      ],
+      "modelsUsed": [
+        "gpt-6.2-sol"
+      ],
+      "outputTokens": 174,
+      "totalCost": 0.025322,
+      "totalTokens": 10215,
+      "costCapturedAt": "2026-12-24 04:00"
     }
   ],
   "totals": {
-    "inputTokens": 288901788,
-    "outputTokens": 26303269,
-    "cacheCreationTokens": 43899238,
+    "inputTokens": 288909433,
+    "outputTokens": 26303443,
+    "cacheCreationTokens": 43901634,
     "cacheReadTokens": 5759964518,
-    "totalTokens": 6125451175,
-    "totalCost": 3938.592371250599
+    "totalTokens": 6125461390,
+    "totalCost": 3938.617693250599
   }
 }
