@@ -5959,35 +5959,286 @@
       "costCapturedAt": "2026-12-23 03:02"
     },
     {
-      "cacheCreationTokens": 0,
-      "cacheReadTokens": 2999450,
+      "cacheCreationTokens": 4545270,
+      "cacheReadTokens": 358925427,
       "date": "2026-12-23",
-      "inputTokens": 178065,
+      "inputTokens": 11295589,
       "modelBreakdowns": [
         {
+          "cacheCreationTokens": 1369789,
+          "cacheReadTokens": 19110213,
+          "cost": 14.811847159999987,
+          "inputTokens": 452,
+          "modelName": "claude-opus-5-5",
+          "outputTokens": 71094
+        },
+        {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 2999450,
-          "cost": 0.10444380000000002,
-          "inputTokens": 178065,
+          "cacheReadTokens": 120257152,
+          "cost": 9.099095280000007,
+          "inputTokens": 2557035,
+          "modelName": "deepseek-v4-pro",
+          "outputTokens": 212438
+        },
+        {
+          "cacheCreationTokens": 3175481,
+          "cacheReadTokens": 139797849,
+          "cost": 2.277513715000001,
+          "inputTokens": 1851,
+          "modelName": "gpt-6-luna",
+          "outputTokens": 202919
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 10379776,
+          "cost": 2.2599868532499987,
+          "inputTokens": 3058107,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 30289
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 68491729,
+          "cost": 1.4286099292683994,
+          "inputTokens": 4803280,
           "modelName": "deepseek-v4.1-flash-free",
-          "outputTokens": 9730
+          "outputTokens": 318309
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 17536,
+          "cost": 0.17944294,
+          "inputTokens": 39384,
+          "modelName": "mimo-v2.6-pro",
+          "outputTokens": 33
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 685316,
+          "cost": 0.14492595000000003,
+          "inputTokens": 72528,
+          "modelName": "gemini-3.7-flash",
+          "outputTokens": 2934
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 28672,
+          "cost": 0.096940497,
+          "inputTokens": 24000,
+          "modelName": "kimi-k3-1",
+          "outputTokens": 66
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0773504,
+          "inputTokens": 54980,
+          "modelName": "glm-5.3",
+          "outputTokens": 28
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0773504,
+          "inputTokens": 54980,
+          "modelName": "glm-5.2",
+          "outputTokens": 29
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1408,
+          "cost": 0.07677048,
+          "inputTokens": 53572,
+          "modelName": "glm-5.4",
+          "outputTokens": 28
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 23680,
+          "cost": 0.068158,
+          "inputTokens": 30646,
+          "modelName": "minimax-m4-highspeed",
+          "outputTokens": 28
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 27692,
+          "cost": 0.060957199999999996,
+          "inputTokens": 57918,
+          "modelName": "step-5",
+          "outputTokens": 29
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 29696,
+          "cost": 0.05079511,
+          "inputTokens": 22992,
+          "modelName": "kimi-k3.1-pro",
+          "outputTokens": 82
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.050017900000000004,
+          "inputTokens": 53746,
+          "modelName": "auto",
+          "outputTokens": 32
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 14848,
+          "cost": 0.0344923,
+          "inputTokens": 39564,
+          "modelName": "minimax-m4",
+          "outputTokens": 130
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 28672,
+          "cost": 0.032544,
+          "inputTokens": 24020,
+          "modelName": "kimi-k2.8-preview",
+          "outputTokens": 84
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 408,
+          "cost": 0.01428834,
+          "inputTokens": 53846,
+          "modelName": "space-bunny",
+          "outputTokens": 36
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0083898,
+          "inputTokens": 54992,
+          "modelName": "glm-5.3-flash",
+          "outputTokens": 28
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1084,
+          "cost": 0.007706741,
+          "inputTokens": 53523,
+          "modelName": "minimax-m3.1-flash",
+          "outputTokens": 34
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 29696,
+          "cost": 0.007382976,
+          "inputTokens": 22652,
+          "modelName": "kimi-k3.2-flash",
+          "outputTokens": 84
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0,
+          "inputTokens": 53909,
+          "missingPricing": true,
+          "modelName": "hy4std",
+          "outputTokens": 60
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0,
+          "inputTokens": 53802,
+          "missingPricing": true,
+          "modelName": "hy4flash",
+          "outputTokens": 32
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0,
+          "inputTokens": 53810,
+          "missingPricing": true,
+          "modelName": "hy4flash-free",
+          "outputTokens": 32
         }
       ],
       "modelsUsed": [
-        "deepseek-v4.1-flash-free"
+        "deepseek-v4.1-flash-free",
+        "claude-opus-5-5",
+        "gemini-3.7-flash",
+        "deepseek-v4.1-flash",
+        "deepseek-v4-pro",
+        "gpt-6-luna",
+        "hy4std",
+        "hy4flash",
+        "hy4flash-free",
+        "step-5",
+        "space-bunny",
+        "kimi-k3.2-flash",
+        "minimax-m4",
+        "minimax-m4-highspeed",
+        "glm-5.4",
+        "glm-5.3",
+        "glm-5.3-flash",
+        "glm-5.2",
+        "kimi-k3.1-pro",
+        "kimi-k3-1",
+        "kimi-k2.8-preview",
+        "minimax-m3.1-flash",
+        "mimo-v2.6-pro",
+        "auto"
       ],
-      "outputTokens": 9730,
-      "totalCost": 0.10444380000000002,
-      "totalTokens": 3205038,
-      "costCapturedAt": "2026-12-23 03:02"
+      "outputTokens": 838858,
+      "totalCost": 30.86456597151831,
+      "totalTokens": 377414618,
+      "costCapturedAt": "2026-12-24 03:01"
+    },
+    {
+      "cacheCreationTokens": 425303,
+      "cacheReadTokens": 31636293,
+      "date": "2026-12-24",
+      "inputTokens": 186239,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 8190720,
+          "cost": 0.49273092,
+          "inputTokens": 177141,
+          "modelName": "deepseek-v4-pro",
+          "outputTokens": 24873
+        },
+        {
+          "cacheCreationTokens": 425303,
+          "cacheReadTokens": 23445573,
+          "cost": 0.3444770050000001,
+          "inputTokens": 894,
+          "modelName": "gpt-6-luna",
+          "outputTokens": 52087
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.006550500000000001,
+          "inputTokens": 8204,
+          "modelName": "gemini-3.7-flash",
+          "outputTokens": 23
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4-pro",
+        "gemini-3.7-flash",
+        "gpt-6-luna"
+      ],
+      "outputTokens": 76983,
+      "totalCost": 0.8437584249999996,
+      "totalTokens": 32460278,
+      "costCapturedAt": "2026-12-24 03:01"
     }
   ],
   "totals": {
-    "inputTokens": 583581468,
-    "outputTokens": 29634956,
-    "cacheCreationTokens": 77068952,
-    "cacheReadTokens": 8979515815,
-    "totalTokens": 9685562084,
-    "totalCost": 5280.9764563766
+    "inputTokens": 594885231,
+    "outputTokens": 30541067,
+    "cacheCreationTokens": 82039525,
+    "cacheReadTokens": 9367078085,
+    "totalTokens": 10092231942,
+    "totalCost": 5312.580336973118
   }
 }
