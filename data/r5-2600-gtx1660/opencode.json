@@ -6376,34 +6376,66 @@
     },
     {
       "cacheCreationTokens": 0,
-      "cacheReadTokens": 17748992,
+      "cacheReadTokens": 32575744,
       "date": "2026-12-28",
-      "inputTokens": 671348,
+      "inputTokens": 2242397,
       "modelBreakdowns": [
         {
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 17748992,
+          "cacheReadTokens": 662784,
+          "cost": 0.2558254990900001,
+          "inputTokens": 369473,
+          "modelName": "deepseek-v4.1-flash",
+          "outputTokens": 5937
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 31912960,
           "cost": 0,
-          "inputTokens": 671348,
+          "inputTokens": 1872924,
           "modelName": "deepseek-v4.1-flash-free",
-          "outputTokens": 80116
+          "outputTokens": 142029
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free",
+        "deepseek-v4.1-flash"
+      ],
+      "outputTokens": 147966,
+      "totalCost": 0.2558254990900001,
+      "totalTokens": 35223850,
+      "costCapturedAt": "2026-12-29 03:01"
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 3342080,
+      "date": "2026-12-29",
+      "inputTokens": 185703,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 3342080,
+          "cost": 0,
+          "inputTokens": 185703,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 11046
         }
       ],
       "modelsUsed": [
         "deepseek-v4.1-flash-free"
       ],
-      "outputTokens": 80116,
+      "outputTokens": 11046,
       "totalCost": 0,
-      "totalTokens": 18671335,
-      "costCapturedAt": "2026-12-28 03:01"
+      "totalTokens": 3551191,
+      "costCapturedAt": "2026-12-29 03:01"
     }
   ],
   "totals": {
-    "inputTokens": 723722875,
-    "outputTokens": 31131952,
+    "inputTokens": 725479627,
+    "outputTokens": 31210848,
     "cacheCreationTokens": 82781608,
-    "cacheReadTokens": 9501645946,
-    "totalTokens": 10357955363,
-    "totalCost": 5321.143796793042
+    "cacheReadTokens": 9519814778,
+    "totalTokens": 10378059069,
+    "totalCost": 5321.399622292132
   }
 }
