@@ -6487,14 +6487,60 @@
       "totalCost": 5.60814144,
       "totalTokens": 10292831,
       "costCapturedAt": "2026-12-31 03:02"
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 604672,
+      "date": "2026-12-31",
+      "inputTokens": 192605,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 604672,
+          "cost": 0,
+          "inputTokens": 192605,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 5480
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free"
+      ],
+      "outputTokens": 5480,
+      "totalCost": 0,
+      "totalTokens": 804764,
+      "costCapturedAt": "2027-01-01 03:02"
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 734464,
+      "date": "2027-01-01",
+      "inputTokens": 147636,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 734464,
+          "cost": 0,
+          "inputTokens": 147636,
+          "modelName": "deepseek-v4.1-flash-free",
+          "outputTokens": 943
+        }
+      ],
+      "modelsUsed": [
+        "deepseek-v4.1-flash-free"
+      ],
+      "outputTokens": 943,
+      "totalCost": 0,
+      "totalTokens": 884596,
+      "costCapturedAt": "2027-01-01 03:02"
     }
   ],
   "totals": {
-    "inputTokens": 726298194,
-    "outputTokens": 31264998,
+    "inputTokens": 726638435,
+    "outputTokens": 31271421,
     "cacheCreationTokens": 83328847,
-    "cacheReadTokens": 9530917353,
-    "totalTokens": 10390648845,
+    "cacheReadTokens": 9532256489,
+    "totalTokens": 10392338205,
     "totalCost": 5327.278194904132
   }
 }
